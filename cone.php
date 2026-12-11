@@ -1,4 +1,3 @@
-
 <?php
 
 $host = getenv("DB_HOST");
@@ -28,5 +27,3 @@ if (!$conexion->real_connect(
 }
 
 $conexion->set_charset("utf8mb4");
-
-?>
